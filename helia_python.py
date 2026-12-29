@@ -4,7 +4,7 @@ Created on Sun Oct 18 19:12:18 2026
 
 @author: PC123
 """
-
+"""
 print("helia")
 
 
@@ -25,6 +25,7 @@ b=3.15
 c="helia"
 
 print(type(c))
+"""
 """
 n=input("لطفا نام خود را وارد کنید")
 print(n)
@@ -352,6 +353,7 @@ with open("name.text","w")as file:
     file.write(age)
     
 """
+"""
 #درست کردن فایل
 file=open("test.text","w")
 file.write("hello helia")
@@ -393,8 +395,8 @@ with open("name.text","w")as file:
     file.write(age)
     
     
-"""bool"""
-
+""""""
+#bool
 a=True
 print(type(a))
 #بول ها درست و غلط هستند
@@ -478,3 +480,267 @@ if number %2==0 :
 else:
     print("odd")
 """
+"""
+age=int(input("enter your age:"))
+if age >= 18:
+    print("you can enter")
+else:
+    print("you cannot enter")
+    
+score=19
+if score >= 10:
+    print("passed")
+elif score>= 18:
+    print("excellent")
+    
+for i in range(3):
+    print("helia")
+#هلیا را سه بار تکرار میکند
+
+for i in range(1,11):
+    print(i)
+#از یک تا 10 میشمارد
+
+for i in range(1,11,2):
+    print(i)
+#یکی درمیان عدد فرد میشمارد
+
+for i in range(0,11,2):
+    print(i)
+#یکی درمیان عدد زوج میشمارد
+
+name="helia"
+for i in name:
+    print(i)
+#هلیا را پرینت میکند هر حروف راجدا جدا
+
+name="helia"
+cunt=0
+for i in name:
+    if i=="a":
+        cunt+=1 
+print(cunt)
+#تعداد a در اسم هلیا را پیدا میکند
+"""
+"""
+my_list=["helia", "nazi", "reza", "helia","baran"]
+cunt=0
+for i in my_list:
+    if i=="helia":
+        cunt+=1 
+    print(i)
+print(cunt)
+#یک لیست درست میکنیم و هربار اگر هلیا بود یکی به کانت ما اضاف میکند
+#پرینتi جز حلقه فور نیست ولی در حلقه ایف است
+
+my_number=[1, 2, 5, 7, 9, 6, 4, 8, 10]
+cunt=0
+for i in my_number:
+    if i %2 ==0:
+        cunt+=1 
+        print(f"{i} is even")
+    else:
+        print(f"{i} is odd")
+print(f"we had {cunt} even numbers")
+#اعداد لیست را میگیرد اگر زوج بود پیام زوج و اگر نبود پیام فرد میدهد و اعداد زوج را میشمارد
+
+people=(("helia",16),("baran",20),("nazi",14))
+for name,age in people:
+    print(f"{name} is {age} old")
+#اسم و سن را پرینت میکند
+
+people1={"helia":(16, 162),
+         "neda":(19, 169),
+         "ali":(14, 165)
+    }
+for i in people1:
+    print(i, people1[i][0],people1[i][1])
+    
+
+my_list=["ali","abbas","roya","ali","helia","ali"]
+
+cunt1=0
+cunt2=0
+for i in my_list:
+    if i == "ali":
+        cunt1 += 1 
+    if i == "helia":
+        cunt2 += 1 
+print(cunt1)
+print(cunt2)
+#چک میکند ببیند چند علی و چند هلیا وجود دارد
+
+person2={
+    "name:":"ali",
+    "age:":20,
+    "city:":"tehran"}
+
+for i, j in person2.items():
+    print(i, j)
+#کلید و مقدار را چاپ می کند
+i=1 
+while i <=10:
+    print(i)
+    i +=1
+#چک میکند اگر عدد کوچکتراز 10 بود چاپ میکند و یکی به ان اضاف میکند و باز عدد را چاپ میکند
+i=1
+while i <=20:
+    if i % 2==0:
+        print(i)
+    i +=1
+#اعداد زوج کوچکتر از بیست را چاپ میکند
+
+students=[]
+name=input("enter student name(exit to stop):")
+while name != "exit":
+    students.append(name)
+    name=input("enter student name(exit to stop):")
+print("studets list:")
+for student in students:
+    print(student)
+#نام دریافت میکند تا زمانی که exit دریافت نکند نام چاپ میکند بعداز دیدن exit لیست نام هارا به ما میدهد
+
+for a in [1, 2, 3, 4, 5, 6, 7]:
+    if a==3:
+        break
+    print(a)
+#حلقه را ادامه میدهد تا زمانی که عذذ سه را ببیند دیگر ادامه نمیدهد
+#breakیعنی شکستن و ادامه ندادن 
+for b in [1, 2, 3, 4, 5, 6, 7]:
+    if b==3:
+        continue
+    print(b)
+#عدد سه را چاپ نمیکند
+
+numbers=[1, 2, 3, 4, 5, 6, 7, 8]
+even_number=[]
+for number in numbers:
+    if number %2==0:
+        even_number.append(number)
+print(even_number)
+#اعداد را دریافت می کند اگر زوج بود به لیست اعداد زوج اضاف میکند
+"""
+"""
+n=[]
+for a in range(1,50):
+    if a %2==0:
+        n.append(a)
+print(n)
+   
+l=[2, 4, 6, 8]
+nl=[]
+for i in l:
+    nl.append(i ** 2)
+print(nl)    
+    
+    
+my_list1=[1, 3, 5, 7]
+n_list=[x *2 for x in my_list1]
+print(n_list)
+    
+ml=[1, 2, 3, 4, 5, 6, 8]  
+ml2=[n for n in ml if n%2==0]
+print(ml2)
+
+ml=[1, 2, 3, 4, 5, 6, 8]  
+ml2=[n for n in ml if n%2!=0]
+print(ml2)
+
+ml=[1, 2, 3, 4, 5, 6, 8, 3.14, 5.5, 1.5, 1.2]  
+ml2=[n for n in ml if type(n)==float]
+print(ml2)
+
+
+for a in range(10):
+    for b in range(10):
+        print(a*b,end="\t")
+name=["helia", "nazi", "neda"]
+for i, j in enumerate(name):
+    print(i, j)
+ 
+name1=["helia", "nazi", "mahdis"]
+famili=["mirzaei",  "mangeli", "gholami"]
+age=[28, 15, 18]
+
+for d in zip(name1, famili, age):
+    print(d)
+
+name1=["helia", "nazi", "mahdis"]
+age=[28, 15, 18]
+my_dict=dict(zip(name1, age))
+print(my_dict)
+"""
+"""
+#تابع
+
+def hello():
+    print("hello word")
+hello()
+
+def hello1(name):
+    for i in range(3):
+        print(f"hello wellcom:{name}")
+hello1("helia")
+#با استفاده از تابع سه بار میگه سلام خوش امدی هلیا
+
+def sey_hello_n_time(name, n):
+    for i in range(n):
+        print(f"hello wellcom:{name}")
+sey_hello_n_time("nazi", 2)
+#خودمون بهش تایین میکنیم که چند بار جمله رو تکرار کنه
+
+def sum_of_number(a, b):
+    res= a + b
+    print(res)
+sum_of_number(4, 8)
+
+
+def sum_of_number1(a, b):
+    return a + b 
+print(sum_of_number1(2, 9))
+
+def rectangle_area(length, width):
+    return length * width
+res = rectangle_area(5, 6)
+print(res)
+
+def number_even(number):
+    if number %2==0:
+        return "enven"
+    else:
+        return "odd"
+resalt=number_even(int(input("num:")))
+print(resalt)
+
+def avrag_sum(number1, number2, number3):
+    res1 = number1+number2+number3/3 
+    return res1
+
+num1=int(input("adad1:"))
+num2=int(input("adad2:"))
+num3=int(input("adad3:"))
+avr=avrag_sum(num1, num2, num3)
+print(avr)
+"""
+
+def calculator(a, b, operator):
+    if operator == "+":
+        return a + b
+    elif operator == "-":
+        return a - b
+    elif operator == "*":
+        return a * b
+    elif operator == "/":
+        return a / b
+    else:
+        return "عملگر نامعتبر است"
+
+num1=float(input("عدد اول:"))
+operator=(input("عملگر را وارد کنید:"))
+num2=float(input("عدد سوم:"))
+
+result= calculator(num1, num2, operator)
+
+print("نتیجه:", result)
+
+
